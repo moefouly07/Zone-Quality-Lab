@@ -1,0 +1,10 @@
+{
+  "spec_version": "v0.2",
+  "status": "ready to seal, pending Bob seal",
+  "files": {
+    "CLAUDE.md": "f15753c4c4b7ea32f6f9b197fc7c64cb72f575addc99ea3d65d334b80fa81e90",
+    "spec/DECISIONS.md": "15835e08b78018d36f1b73205b1a37dee80d71871eb96020fbda2d9cd310668a",
+    "spec/IMPLEMENTATION_PLAN.md": "5562be23bee3aa3ccbbd6dc27f39725f637efe7273feefcaa532c6c2efda3095",
+    "spec/ZONE_QUALITY_TEST_v0.2.md": "d5bd7df3050bd3dbd56bcc958f062a6c58da7da30a913db76858c64e897ec8b7"
+  }
+}
